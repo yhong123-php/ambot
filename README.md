@@ -48,5 +48,3 @@ Authored by Gregorio Mulawan, 2026.
 - Replace <YOUR_GIT_URL> with your actual repo URL.
 - Add screenshots or GIFs of your UI in the README for extra polish.
 - Commit this README so your repo immediately looks like it’s your original work.
-
-Do you want me to also generate the MIT LICENSE file with your name and year, so your repo is legally stamped as authored by you?
